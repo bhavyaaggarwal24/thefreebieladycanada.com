@@ -4398,14 +4398,14 @@
   },
   "B004RFF57C": {
     "asin": "B004RFF57C",
-    "title_short": "Energizer MAX AA, 16 Pack",
+    "title_short": "Energizer MAX AA Batteries, 16 Pack",
     "was": 15.97,
-    "now": 11.14,
-    "pct": 30,
+    "now": 9.97,
+    "pct": 38,
     "link": "https://www.amazon.ca/dp/B004RFF57C?tag=thefreebiel04-20&linkCode=ll1&language=en_CA",
     "coupon_note": "",
     "first_seen": "2026-10-06",
-    "last_seen": "2026-10-08",
+    "last_seen": "2026-12-03",
     "slug": "b004rff57c-energizer-max-aa-16-pack"
   },
   "B00E86SODC": {
@@ -8049,5 +8049,65 @@
     "first_seen": "2026-11-12",
     "last_seen": "2026-11-12",
     "slug": "b0035lcfnq-duracell-coppertop-aa-batteries-24-count"
+  },
+  "B0B5B5LSNT": {
+    "asin": "B0B5B5LSNT",
+    "title_short": "Oral-B Pro 300 Sensitive Clean Electric Toothbrush",
+    "was": 34.99,
+    "now": 19.97,
+    "pct": 43,
+    "link": "https://www.amazon.ca/dp/B0B5B5LSNT?tag=thefreebiel04-20&linkCode=ll1&language=en_CA",
+    "coupon_note": "",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "slug": "b0b5b5lsnt-oral-b-pro-300-sensitive-clean-electric-toothbrush"
+  },
+  "B084DJQ5F6": {
+    "asin": "B084DJQ5F6",
+    "title_short": "Webber Naturals Vitamin B12 1000 mcg, 150 Tablets",
+    "was": 19.77,
+    "now": 12.32,
+    "pct": 38,
+    "link": "https://www.amazon.ca/dp/B084DJQ5F6?tag=thefreebiel04-20&linkCode=ll1&language=en_CA",
+    "coupon_note": "",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "slug": "b084djq5f6-webber-naturals-vitamin-b12-1000-mcg-150-tablets"
+  },
+  "B005CSKBHC": {
+    "asin": "B005CSKBHC",
+    "title_short": "Sensodyne Whitening & Tartar Toothpaste, 135 mL",
+    "was": 7.49,
+    "now": 4.97,
+    "pct": 34,
+    "link": "https://www.amazon.ca/dp/B005CSKBHC?tag=thefreebiel04-20&linkCode=ll1&language=en_CA",
+    "coupon_note": "",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "slug": "b005cskbhc-sensodyne-whitening-tartar-toothpaste-135-ml"
+  },
+  "B0BV54D9JH": {
+    "asin": "B0BV54D9JH",
+    "title_short": "Pampers Sensitive Baby Wipes, 12 Pop-Top Packs (1008 Wipes)",
+    "was": 29.99,
+    "now": 23.97,
+    "pct": 20,
+    "link": "https://www.amazon.ca/dp/B0BV54D9JH?tag=thefreebiel04-20&linkCode=ll1&language=en_CA",
+    "coupon_note": "",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "slug": "b0bv54d9jh-pampers-sensitive-baby-wipes-12-pop-top-packs-1008-wipes"
+  },
+  "B08468BNF9": {
+    "asin": "B08468BNF9",
+    "title_short": "McCafe Premium Medium Dark Roast K-Cup Coffee Pods, 48 Count",
+    "was": 43.99,
+    "now": 36.77,
+    "pct": 16,
+    "link": "https://www.amazon.ca/dp/B08468BNF9?tag=thefreebiel04-20&linkCode=ll1&language=en_CA",
+    "coupon_note": "",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "slug": "b08468bnf9-mccafe-premium-medium-dark-roast-k-cup-coffee-pods-48-count"
   }
 }
